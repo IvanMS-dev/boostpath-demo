@@ -1,0 +1,1322 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BoostPath — Prepara la EBAU de forma inteligente</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════════════
+     PANTALLA 1 — LANDING
+══════════════════════════════════════════════════════════════ -->
+<div id="screen-landing" class="screen active">
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="navbar-logo">
+      <div class="logo-icon">B</div>
+      BoostPath
+    </div>
+    <div class="navbar-links">
+      <a class="nav-link" onclick="showScreen('screen-como')">Cómo funciona</a>
+      <a class="nav-link" onclick="showScreen('screen-precios')">Precios</a>
+      <button class="btn btn-outline btn-sm" onclick="showScreen('screen-onboarding')">Iniciar sesión</button>
+      <button class="btn btn-primary btn-sm" onclick="showScreen('screen-onboarding')">Empezar gratis</button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-inner">
+      <!-- Texto izquierda -->
+      <div>
+        <div class="hero-eyebrow">✦ Preparación inteligente para la EBAU</div>
+        <h1 class="hero-title">
+          Estudia mejor,<br>
+          no más.<br>
+          <span>Alcanza tu nota.</span>
+        </h1>
+        <p class="hero-subtitle">
+          BoostPath detecta tus puntos débiles, crea un plan de estudio personalizado con IA
+          y hace un seguimiento de tu progreso hacia la nota que necesitas.
+        </p>
+        <div class="hero-actions">
+          <button class="btn btn-primary btn-lg" onclick="showScreen('screen-onboarding')">
+            Empezar diagnóstico gratuito
+          </button>
+          <button class="btn btn-outline btn-lg" onclick="showScreen('screen-como')">
+            Ver cómo funciona
+          </button>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="hero-stat-num">+2.300</span>
+            <span class="hero-stat-label">Estudiantes activos</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">94%</span>
+            <span class="hero-stat-label">Mejoran su nota estimada</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">8,6</span>
+            <span class="hero-stat-label">Nota media alcanzada</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Preview del dashboard -->
+      <div class="hero-visual">
+        <div class="hv-header">
+          <div class="hv-dot" style="background:#ef4444"></div>
+          <div class="hv-dot" style="background:#f59e0b;margin-left:6px"></div>
+          <div class="hv-dot" style="background:#22c55e;margin-left:6px"></div>
+          <span class="hv-title">Panel de Ana · EBAU Madrid 2026</span>
+        </div>
+        <div class="hv-body">
+          <div class="hv-metric">
+            <div>
+              <div class="hv-metric-label">Nota estimada actual</div>
+              <div class="hv-metric-value">10,4</div>
+              <div class="hv-metric-sub">Objetivo: 12,8 · Días restantes: 21</div>
+            </div>
+            <div>
+              <span class="badge badge-orange">62% probabilidad</span>
+            </div>
+          </div>
+          <div style="padding: 0 2px">
+            <div class="hv-bar-label">
+              <span>Progreso Matemáticas</span>
+              <span style="font-size:12px;font-weight:700;color:#1D4ED8">44%</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" style="width:44%"></div></div>
+          </div>
+          <div style="padding: 0 2px">
+            <div class="hv-bar-label">
+              <span>Progreso Historia</span>
+              <span style="font-size:12px;font-weight:700;color:#D97706">51%</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill orange" style="width:51%"></div></div>
+          </div>
+          <div style="padding: 0 2px">
+            <div class="hv-bar-label">
+              <span>Progreso Lengua</span>
+              <span style="font-size:12px;font-weight:700;color:#15803D">78%</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill green" style="width:78%"></div></div>
+          </div>
+          <button class="btn btn-primary btn-sm" style="width:100%;justify-content:center" onclick="showScreen('screen-onboarding')">
+            Crear mi plan personalizado →
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Beneficios -->
+  <section class="benefits-strip">
+    <div class="benefits-inner">
+      <div class="benefit-card">
+        <div class="benefit-icon">🎯</div>
+        <div class="benefit-title">Detecta tus puntos débiles</div>
+        <div class="benefit-desc">Un test inicial analiza qué temas dominas y cuáles necesitas reforzar antes del examen.</div>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon">📋</div>
+        <div class="benefit-title">Plan de estudio personalizado</div>
+        <div class="benefit-desc">La IA crea un plan adaptado a tu nota objetivo, tus asignaturas y el tiempo disponible.</div>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon">📈</div>
+        <div class="benefit-title">Sigue tu progreso</div>
+        <div class="benefit-desc">Monitoriza tu evolución y la probabilidad de alcanzar tu nota en tiempo real.</div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer-mini">
+    © 2026 BoostPath · Preparación inteligente para la EBAU/EVAU/PAU ·
+    <a onclick="showScreen('screen-precios')" style="color:var(--blue-mid);cursor:pointer">Ver precios</a>
+  </footer>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     PANTALLA 2 — CÓMO FUNCIONA
+══════════════════════════════════════════════════════════════ -->
+<div id="screen-como" class="screen">
+  <nav class="navbar">
+    <div class="navbar-logo" onclick="showScreen('screen-landing')" style="cursor:pointer">
+      <div class="logo-icon">B</div>BoostPath
+    </div>
+    <div class="navbar-links">
+      <button class="btn btn-ghost btn-sm" onclick="showScreen('screen-landing')">← Volver</button>
+      <button class="btn btn-primary btn-sm" onclick="showScreen('screen-onboarding')">Empezar gratis</button>
+    </div>
+  </nav>
+
+  <section class="how-section" style="flex:1">
+    <div class="section-inner">
+      <div class="section-label">El método BoostPath</div>
+      <h2 class="section-title">De cero a tu nota objetivo,<br>paso a paso</h2>
+      <p class="section-sub">No estudies más horas. Estudia las horas adecuadas, los temas correctos, con el método que funciona.</p>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <div class="step-title">Test de diagnóstico</div>
+          <div class="step-desc">Respondemos preguntas tipo EBAU para detectar exactamente qué temas dominas y cuáles no.</div>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <div class="step-title">Plan personalizado</div>
+          <div class="step-desc">La IA crea un plan semanal adaptado a tu nota objetivo, tus puntos débiles y el tiempo disponible.</div>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <div class="step-title">Practica y corrige</div>
+          <div class="step-desc">Ejercicios y exámenes anteriores con corrección automática y explicación detallada de cada error.</div>
+        </div>
+        <div class="step-card">
+          <div class="step-num">4</div>
+          <div class="step-title">Sigue tu evolución</div>
+          <div class="step-desc">Monitoriza tu progreso, ajusta el plan y consulta la probabilidad de alcanzar tu nota en tiempo real.</div>
+        </div>
+      </div>
+
+      <div style="text-align:center;margin-top:56px">
+        <button class="btn btn-primary btn-lg" onclick="showScreen('screen-onboarding')">
+          Empezar mi diagnóstico gratuito →
+        </button>
+        <p style="margin-top:12px;font-size:13px;color:var(--text-muted)">Sin necesidad de tarjeta de crédito</p>
+      </div>
+    </div>
+  </section>
+  <footer class="footer-mini">© 2026 BoostPath</footer>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     PANTALLA 3 — PRECIOS
+══════════════════════════════════════════════════════════════ -->
+<div id="screen-precios" class="screen">
+  <nav class="navbar">
+    <div class="navbar-logo" onclick="showScreen('screen-landing')" style="cursor:pointer">
+      <div class="logo-icon">B</div>BoostPath
+    </div>
+    <div class="navbar-links">
+      <button class="btn btn-ghost btn-sm" onclick="showScreen('screen-landing')">← Volver</button>
+      <button class="btn btn-primary btn-sm" onclick="showScreen('screen-onboarding')">Empezar gratis</button>
+    </div>
+  </nav>
+
+  <section class="pricing-section">
+    <div style="max-width:860px;margin:0 auto">
+      <div class="section-label" style="text-align:center">Planes y precios</div>
+      <h2 class="section-title" style="text-align:center">Una alternativa seria,<br>a una fracción del coste</h2>
+      <p style="text-align:center;color:var(--text-muted);margin-top:10px;font-size:15px">
+        Un profesor particular en Madrid cuesta entre 25 y 50 €/hora.<br>
+        BoostPath te da preparación personalizada con IA por 19,99 €/mes.
+      </p>
+
+      <div class="pricing-grid">
+        <!-- Plan gratuito -->
+        <div class="pricing-card">
+          <div class="pricing-plan">Plan Gratuito</div>
+          <div class="pricing-price"><sup>€</sup>0<span>/mes</span></div>
+          <p class="pricing-desc">Para empezar a explorar BoostPath sin compromiso.</p>
+          <div class="pricing-features">
+            <div class="pf-item"><span class="pf-check">✓</span> Test inicial de diagnóstico (limitado)</div>
+            <div class="pf-item"><span class="pf-check">✓</span> 10 ejercicios por asignatura al mes</div>
+            <div class="pf-item"><span class="pf-check">✓</span> Dashboard básico con tu nivel actual</div>
+            <div class="pf-item"><span class="pf-check">✓</span> Vista parcial del plan de estudio</div>
+            <div class="pf-item"><span class="pf-x">✗</span> <span style="color:var(--text-light)">Plan personalizado completo</span></div>
+            <div class="pf-item"><span class="pf-x">✗</span> <span style="color:var(--text-light)">Explicaciones con IA</span></div>
+            <div class="pf-item"><span class="pf-x">✗</span> <span style="color:var(--text-light)">Exámenes anteriores organizados</span></div>
+            <div class="pf-item"><span class="pf-x">✗</span> <span style="color:var(--text-light)">Seguimiento avanzado y probabilidad</span></div>
+          </div>
+          <button class="btn btn-outline btn-full" onclick="showScreen('screen-onboarding')">Empezar gratis</button>
+        </div>
+
+        <!-- Plan Premium -->
+        <div class="pricing-card featured">
+          <div class="pricing-badge-top">⭐ Más popular</div>
+          <div class="pricing-plan" style="color:var(--blue-mid)">Plan Premium</div>
+          <div class="pricing-price" style="color:var(--navy)"><sup>€</sup>19<span style="font-size:28px;font-weight:800;color:var(--navy)">,99</span><span>/mes</span></div>
+          <p class="pricing-desc">Preparación completa y personalizada para alcanzar tu nota objetivo.</p>
+          <div class="pricing-features">
+            <div class="pf-item"><span class="pf-check">✓</span> Diagnóstico completo por asignatura y tema</div>
+            <div class="pf-item"><span class="pf-check">✓</span> Plan de estudio personalizado y dinámico</div>
+            <div class="pf-item"><span class="pf-check">✓</span> Ejercicios ilimitados con corrección automática</div>
+            <div class="pf-item"><span class="pf-check">✓</span> Explicaciones con IA de cada error</div>
+            <div class="pf-item"><span class="pf-check">✓</span> Biblioteca completa de exámenes anteriores</div>
+            <div class="pf-item"><span class="pf-check">✓</span> Seguimiento avanzado y probabilidad de nota</div>
+            <div class="pf-item"><span class="pf-check">✓</span> Recordatorios y alertas de retraso</div>
+            <div class="pf-item"><span class="pf-check">✓</span> Panel de seguimiento para padres</div>
+          </div>
+          <button class="btn btn-primary btn-full" onclick="showScreen('screen-onboarding')">Empezar 7 días gratis →</button>
+          <p style="text-align:center;font-size:12px;color:var(--text-muted);margin-top:10px">Sin compromiso · Cancela cuando quieras</p>
+        </div>
+      </div>
+
+      <div class="vs-academia">
+        <div class="vs-icon">💡</div>
+        <div>
+          <div class="vs-text">19,99 €/mes vs. 200–400 €/mes de una academia</div>
+          <div class="vs-sub">BoostPath ofrece preparación personalizada con IA a menos del 10% del coste de clases particulares tradicionales.</div>
+        </div>
+      </div>
+
+      <p class="pricing-note">
+        BoostPath no reemplaza el esfuerzo del estudiante — lo hace más eficiente.
+        Con un plan adaptado a sus puntos débiles, cada hora de estudio cuenta más.
+      </p>
+    </div>
+  </section>
+  <footer class="footer-mini">© 2026 BoostPath · Preparación inteligente para la EBAU</footer>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     PANTALLA 4 — ONBOARDING (3 pasos)
+══════════════════════════════════════════════════════════════ -->
+<div id="screen-onboarding" class="screen">
+  <nav class="navbar">
+    <div class="navbar-logo" onclick="showScreen('screen-landing')" style="cursor:pointer">
+      <div class="logo-icon">B</div>BoostPath
+    </div>
+    <div class="navbar-links">
+      <button class="btn btn-ghost btn-sm" onclick="showScreen('screen-landing')">← Volver al inicio</button>
+    </div>
+  </nav>
+
+  <div class="onboarding-screen">
+    <div class="ob-topbar">
+      <div class="ob-progress-track">
+        <div class="ob-step-dot done" id="ob-dot-1"></div>
+        <div class="ob-step-dot" id="ob-dot-2"></div>
+        <div class="ob-step-dot" id="ob-dot-3"></div>
+      </div>
+      <div class="ob-step-label" id="ob-step-label">Paso 1 de 3 · Datos básicos</div>
+    </div>
+
+    <div class="ob-form">
+      <!-- STEP 1 -->
+      <div class="ob-step active" id="ob-step-1">
+        <h2 class="ob-form-title">Cuéntanos sobre ti</h2>
+        <p class="ob-form-sub">Solo te pedimos lo imprescindible para personalizar tu plan de estudio.</p>
+        <div class="ob-fields">
+          <div class="ob-row">
+            <div class="form-group">
+              <label class="form-label">Tu nombre</label>
+              <input class="form-input" type="text" placeholder="Ej: Ana García" value="Ana García">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Curso actual</label>
+              <select class="form-select">
+                <option selected>2º de Bachillerato</option>
+                <option>1º de Bachillerato</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Comunidad autónoma donde harás la EBAU</label>
+            <select class="form-select">
+              <option selected>Comunidad de Madrid</option>
+              <option>Cataluña (PAU)</option>
+              <option>Andalucía</option>
+              <option>Comunidad Valenciana</option>
+              <option>País Vasco (EVAU)</option>
+              <option>Galicia (ABAU)</option>
+              <option>Otra comunidad</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Asignaturas que vas a preparar</label>
+            <p class="form-hint" style="margin-bottom:8px">Selecciona todas las que correspondan</p>
+            <div class="tag-group">
+              <span class="tag selected" onclick="toggleTag(this)">Lengua Castellana</span>
+              <span class="tag selected" onclick="toggleTag(this)">Historia de España</span>
+              <span class="tag selected" onclick="toggleTag(this)">Inglés</span>
+              <span class="tag selected" onclick="toggleTag(this)">Matemáticas</span>
+              <span class="tag selected" onclick="toggleTag(this)">Biología</span>
+              <span class="tag" onclick="toggleTag(this)">Física</span>
+              <span class="tag" onclick="toggleTag(this)">Química</span>
+              <span class="tag" onclick="toggleTag(this)">Geografía</span>
+              <span class="tag" onclick="toggleTag(this)">Economía</span>
+              <span class="tag" onclick="toggleTag(this)">Filosofía</span>
+            </div>
+          </div>
+        </div>
+        <div style="margin-top:32px;display:flex;justify-content:flex-end">
+          <button class="btn btn-primary" onclick="obNextStep(2)">Continuar →</button>
+        </div>
+      </div>
+
+      <!-- STEP 2 -->
+      <div class="ob-step" id="ob-step-2">
+        <h2 class="ob-form-title">Tu objetivo académico</h2>
+        <p class="ob-form-sub">La IA usará esta información para calcular qué temas priorizar y cuánto necesitas mejorar.</p>
+        <div class="ob-fields">
+          <div class="form-group">
+            <label class="form-label">Grado universitario al que quieres acceder</label>
+            <input class="form-input" type="text" placeholder="Ej: Medicina, ADE, Ingeniería Informática…" value="Medicina — Universidad Autónoma de Madrid">
+          </div>
+          <div class="ob-row">
+            <div class="form-group">
+              <label class="form-label">Nota de corte aproximada que necesitas</label>
+              <input class="form-input" type="number" placeholder="Ej: 12.8" value="12.8" min="5" max="14" step="0.1">
+              <span class="form-hint">La nota EBAU va de 0 a 14 con las asignaturas de modalidad</span>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Tiempo hasta el examen</label>
+              <select class="form-select">
+                <option>Menos de 1 mes</option>
+                <option selected>Entre 1 y 2 meses</option>
+                <option>Entre 2 y 3 meses</option>
+                <option>Más de 3 meses</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">¿Cuántas horas puedes dedicar al estudio por semana?</label>
+            <div class="tag-group">
+              <span class="tag" onclick="toggleTag(this)">Menos de 5h</span>
+              <span class="tag" onclick="toggleTag(this)">Entre 5 y 10h</span>
+              <span class="tag" onclick="toggleTag(this)">Entre 10 y 15h</span>
+              <span class="tag selected" onclick="toggleTag(this)">Entre 15 y 20h</span>
+              <span class="tag" onclick="toggleTag(this)">Más de 20h</span>
+            </div>
+          </div>
+        </div>
+        <div style="margin-top:32px;display:flex;justify-content:space-between">
+          <button class="btn btn-ghost" onclick="obNextStep(1)">← Atrás</button>
+          <button class="btn btn-primary" onclick="obNextStep(3)">Continuar →</button>
+        </div>
+      </div>
+
+      <!-- STEP 3 -->
+      <div class="ob-step" id="ob-step-3">
+        <h2 class="ob-form-title">Casi listo</h2>
+        <p class="ob-form-sub">Crea tu cuenta para guardar tu progreso y acceder a tu plan desde cualquier dispositivo.</p>
+        <div class="ob-fields">
+          <div class="form-group">
+            <label class="form-label">Correo electrónico</label>
+            <input class="form-input" type="email" placeholder="tu@email.com" value="ana.garcia@email.com">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Contraseña</label>
+            <input class="form-input" type="password" placeholder="Mínimo 8 caracteres" value="••••••••">
+          </div>
+          <div style="background:var(--blue-xsoft);border:1px solid var(--blue-soft);border-radius:var(--radius);padding:14px 16px">
+            <p style="font-size:13px;color:var(--text-mid);line-height:1.5">
+              ✦ Tu plan se adapta automáticamente a medida que practicas.<br>
+              ✦ Recibirás recordatorios para mantener la constancia.<br>
+              ✦ Los primeros 7 días Premium son completamente gratuitos.
+            </p>
+          </div>
+        </div>
+        <div style="margin-top:32px;display:flex;justify-content:space-between;align-items:center;gap:16px">
+          <button class="btn btn-ghost" onclick="obNextStep(2)">← Atrás</button>
+          <button class="btn btn-primary btn-lg" onclick="showScreen('screen-test')" style="flex:1;justify-content:center">
+            Crear cuenta y empezar diagnóstico →
+          </button>
+        </div>
+        <p style="margin-top:14px;font-size:12px;color:var(--text-muted);text-align:center">
+          Al continuar aceptas los Términos de uso y la Política de privacidad de BoostPath.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     PANTALLA 5 — TEST DE DIAGNÓSTICO
+══════════════════════════════════════════════════════════════ -->
+<div id="screen-test" class="screen">
+  <nav class="navbar">
+    <div class="navbar-logo">
+      <div class="logo-icon">B</div>BoostPath
+    </div>
+    <div class="navbar-links">
+      <span style="font-size:13px;color:var(--text-muted);font-weight:500">Test de diagnóstico inicial</span>
+    </div>
+  </nav>
+
+  <div class="test-screen">
+    <div class="test-topbar">
+      <div class="test-meta">
+        <div class="test-meta-left">
+          <span class="test-counter" id="test-counter">Pregunta 1 de 5</span>
+          <span class="badge badge-blue" id="test-asig-badge">Matemáticas</span>
+          <span class="badge badge-orange" id="test-dif-badge">Alta dificultad</span>
+        </div>
+        <div class="test-timer">
+          ⏱ Tiempo estimado: <strong>8 minutos</strong>
+        </div>
+      </div>
+      <div class="progress-bar">
+        <div class="progress-fill" id="test-progress-fill" style="width:20%"></div>
+      </div>
+    </div>
+
+    <div class="card test-card">
+      <div class="test-question-label" id="test-tema-label">Tema: Derivadas</div>
+      <div class="test-question" id="test-question">
+        ¿Cuál es la derivada de la función f(x) = 3x² + 2x − 5?
+      </div>
+      <div class="test-options" id="test-options">
+        <!-- Generado por JS -->
+      </div>
+      <div class="test-feedback" id="test-feedback"></div>
+      <div class="test-nav">
+        <div style="font-size:13px;color:var(--text-muted)">
+          Selecciona una respuesta para continuar
+        </div>
+        <button class="btn btn-primary" id="test-next-btn" onclick="testNext()" disabled>
+          Siguiente pregunta →
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     PANTALLA 6 — RESULTADOS DEL DIAGNÓSTICO
+══════════════════════════════════════════════════════════════ -->
+<div id="screen-resultados" class="screen">
+  <nav class="navbar">
+    <div class="navbar-logo">
+      <div class="logo-icon">B</div>BoostPath
+    </div>
+    <div class="navbar-links">
+      <button class="btn btn-primary btn-sm" onclick="showScreen('screen-app'); showAppSection('dashboard')">
+        Ver mi plan →
+      </button>
+    </div>
+  </nav>
+
+  <div class="results-screen">
+    <div class="results-inner">
+      <!-- Cabecera -->
+      <div class="results-header">
+        <div class="results-emoji">📊</div>
+        <div class="results-title">Diagnóstico completado, Ana</div>
+        <div class="results-subtitle">
+          Hemos analizado tu nivel en 5 asignaturas · Tu plan ya está listo
+        </div>
+      </div>
+
+      <!-- Barras de asignaturas -->
+      <div class="card" style="margin-bottom:16px">
+        <div class="card-header">
+          <div>
+            <div class="card-title">Resultado por asignatura</div>
+            <div class="card-subtitle">Basado en tus respuestas del test inicial</div>
+          </div>
+        </div>
+        <div class="progress-subject" id="results-bars">
+          <!-- Generado por JS -->
+        </div>
+      </div>
+
+      <!-- Fortalezas y debilidades -->
+      <div class="results-grid">
+        <div class="results-insight" style="background:var(--green-xsoft);border-color:var(--green-soft)">
+          <div class="insight-label" style="color:var(--green)">✓ Tus puntos fuertes</div>
+          <div class="tag-list" id="results-fortalezas"></div>
+        </div>
+        <div class="results-insight" style="background:var(--red-soft);border-color:#FECACA">
+          <div class="insight-label" style="color:var(--red)">⚠ Temas a reforzar</div>
+          <div class="tag-list" id="results-debilidades"></div>
+        </div>
+      </div>
+
+      <!-- Insight principal -->
+      <div class="results-insight">
+        <div class="insight-label">💡 Recomendación de BoostPath</div>
+        <div class="insight-text" id="results-insight-text"></div>
+      </div>
+
+      <!-- Prioridades -->
+      <div class="card" style="margin-bottom:24px">
+        <div class="card-header"><div class="card-title">Prioridades de estudio según tu diagnóstico</div></div>
+        <div id="results-prioridades" style="display:flex;flex-direction:column;gap:10px"></div>
+      </div>
+
+      <button class="btn btn-primary btn-full btn-lg" onclick="showScreen('screen-app'); showAppSection('dashboard')">
+        Ver mi plan de estudio personalizado →
+      </button>
+      <p style="text-align:center;margin-top:12px;font-size:13px;color:var(--text-muted)">
+        Tu plan se actualiza automáticamente a medida que practicas
+      </p>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     PANTALLA 7 — APP (shell con sidebar)
+══════════════════════════════════════════════════════════════ -->
+<div id="screen-app" class="screen" style="min-height:100vh;background:var(--bg)">
+  <div class="app-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-logo">
+        <div class="logo-icon" style="width:28px;height:28px;font-size:14px">B</div>
+        BoostPath
+      </div>
+
+      <div class="sidebar-user">
+        <div class="sidebar-avatar">A</div>
+        <div>
+          <div class="sidebar-user-name">Ana García</div>
+          <div class="sidebar-user-goal">Objetivo: Medicina · 12,8</div>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="sidebar-section-label">Principal</div>
+        <div class="sidebar-item active" id="nav-dashboard" onclick="showAppSection('dashboard')">
+          <span class="si-icon">⊞</span> Panel de control
+        </div>
+        <div class="sidebar-item" id="nav-plan" onclick="showAppSection('plan')">
+          <span class="si-icon">📋</span> Plan de estudio
+        </div>
+        <div class="sidebar-item" id="nav-ejercicios" onclick="showAppSection('ejercicios')">
+          <span class="si-icon">✏️</span> Ejercicios
+        </div>
+        <div class="sidebar-item" id="nav-biblioteca" onclick="showAppSection('biblioteca')">
+          <span class="si-icon">📁</span> Exámenes anteriores
+        </div>
+        <div class="sidebar-item" id="nav-calendario" onclick="showAppSection('calendario')">
+          <span class="si-icon">📅</span> Calendario
+        </div>
+
+        <div class="sidebar-section-label">Mi cuenta</div>
+        <div class="sidebar-item" id="nav-perfil" onclick="showAppSection('perfil')">
+          <span class="si-icon">👤</span> Mi perfil
+        </div>
+        <div class="sidebar-item" id="nav-padres" onclick="showAppSection('padres')">
+          <span class="si-icon">👨‍👩‍👧</span> Panel de familia
+        </div>
+
+        <div class="sidebar-section-label">Sesión</div>
+        <div class="sidebar-item" onclick="showScreen('screen-landing')">
+          <span class="si-icon">←</span> Volver al inicio
+        </div>
+      </nav>
+
+      <div class="sidebar-premium">
+        <div class="sp-label">⭐ Plan Premium</div>
+        <div class="sp-desc">7 días restantes de prueba gratuita</div>
+        <div class="sp-btn" onclick="showScreen('screen-precios')">Activar Premium</div>
+      </div>
+    </aside>
+
+    <!-- Contenido principal -->
+    <main class="app-main">
+
+      <!-- ─── SECCIÓN: DASHBOARD ───────────────────────────── -->
+      <div id="section-dashboard" class="app-section active">
+        <div class="app-topbar">
+          <div>
+            <div class="app-topbar-title">Buenos días, Ana 👋</div>
+            <div class="app-topbar-sub">Hoy es lunes, 25 de mayo · 21 días para la EBAU · Racha: 7 días consecutivos</div>
+          </div>
+          <button class="btn btn-primary btn-sm" onclick="showAppSection('ejercicios')">Empezar a estudiar →</button>
+        </div>
+
+        <!-- KPIs -->
+        <div class="dash-kpis">
+          <div class="kpi-card featured">
+            <div class="kpi-label">Nota estimada actual</div>
+            <div class="kpi-value">10,4</div>
+            <div class="kpi-sub">Objetivo: 12,8</div>
+            <div class="kpi-badge"><span class="badge" style="background:rgba(255,255,255,.2);color:white">62% probabilidad</span></div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Progreso general</div>
+            <div class="kpi-value">38%</div>
+            <div class="kpi-sub">14 temas completados</div>
+            <div class="kpi-badge"><span class="badge badge-blue">23 pendientes</span></div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Horas esta semana</div>
+            <div class="kpi-value">11h</div>
+            <div class="kpi-sub">Objetivo: 18h/semana</div>
+            <div class="kpi-badge"><span class="badge badge-orange">7h restantes</span></div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Racha actual</div>
+            <div class="kpi-value">7 días</div>
+            <div class="kpi-sub">¡Mantén el ritmo!</div>
+            <div class="kpi-badge"><span class="badge badge-green">Activa</span></div>
+          </div>
+        </div>
+
+        <!-- Grid central -->
+        <div class="dash-grid">
+          <div class="dash-col">
+            <!-- Progreso por asignatura -->
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <div class="card-title">Progreso por asignatura</div>
+                  <div class="card-subtitle">Basado en ejercicios completados y diagnóstico</div>
+                </div>
+              </div>
+              <div class="progress-subject">
+                <div class="ps-item">
+                  <div class="ps-label"><span class="ps-name">Lengua Castellana</span><span class="ps-pct" style="color:var(--green)">78%</span></div>
+                  <div class="progress-bar"><div class="progress-fill green" style="width:78%"></div></div>
+                </div>
+                <div class="ps-item">
+                  <div class="ps-label"><span class="ps-name">Inglés</span><span class="ps-pct" style="color:var(--green)">72%</span></div>
+                  <div class="progress-bar"><div class="progress-fill green" style="width:72%"></div></div>
+                </div>
+                <div class="ps-item">
+                  <div class="ps-label"><span class="ps-name">Historia de España</span><span class="ps-pct" style="color:#D97706">51%</span></div>
+                  <div class="progress-bar"><div class="progress-fill orange" style="width:51%"></div></div>
+                </div>
+                <div class="ps-item">
+                  <div class="ps-label"><span class="ps-name">Matemáticas</span><span class="ps-pct" style="color:var(--red)">44%</span></div>
+                  <div class="progress-bar"><div class="progress-fill red" style="width:44%"></div></div>
+                </div>
+                <div class="ps-item">
+                  <div class="ps-label"><span class="ps-name">Biología</span><span class="ps-pct" style="color:var(--red)">38%</span></div>
+                  <div class="progress-bar"><div class="progress-fill red" style="width:38%"></div></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Accesos rápidos -->
+            <div class="card">
+              <div class="card-header"><div class="card-title">Acceso rápido</div></div>
+              <div class="quick-actions">
+                <div class="qa-btn" onclick="showAppSection('ejercicios')">
+                  <span class="qa-icon">✏️</span>
+                  <span class="qa-label">Ejercicios</span>
+                  <span class="qa-sub">Practica por tema</span>
+                </div>
+                <div class="qa-btn" onclick="showAppSection('plan')">
+                  <span class="qa-icon">📋</span>
+                  <span class="qa-label">Plan de hoy</span>
+                  <span class="qa-sub">Ver tarea programada</span>
+                </div>
+                <div class="qa-btn" onclick="showAppSection('biblioteca')">
+                  <span class="qa-icon">📁</span>
+                  <span class="qa-label">Exámenes</span>
+                  <span class="qa-sub">Años anteriores</span>
+                </div>
+                <div class="qa-btn" onclick="showAppSection('calendario')">
+                  <span class="qa-icon">📅</span>
+                  <span class="qa-label">Calendario</span>
+                  <span class="qa-sub">Planificación completa</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Columna derecha -->
+          <div class="dash-col">
+            <!-- Alerta IA -->
+            <div style="background:var(--blue-xsoft);border:1px solid var(--blue-soft);border-radius:var(--radius-lg);padding:16px 18px">
+              <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:var(--blue-mid);margin-bottom:8px">
+                💡 Recomendación de hoy
+              </div>
+              <p style="font-size:13px;color:var(--text-mid);line-height:1.55">
+                Vamos a priorizar los temas que más pueden ayudarte a subir nota.
+                <strong>Hoy deberías trabajar Matemáticas: derivadas</strong>, porque aparece
+                en el 80% de los exámenes de Madrid y tu precisión actual es del 44%.
+              </p>
+              <button class="btn btn-primary btn-sm" style="margin-top:12px" onclick="showAppSection('ejercicios')">
+                Empezar ahora →
+              </button>
+            </div>
+
+            <!-- Próximas tareas -->
+            <div class="card">
+              <div class="card-header">
+                <div class="card-title">Tareas de esta semana</div>
+                <button class="btn btn-ghost btn-sm" onclick="showAppSection('plan')">Ver plan →</button>
+              </div>
+              <div>
+                <div class="task-item">
+                  <div class="task-dot urgent"></div>
+                  <div class="task-info">
+                    <div class="task-name">Matemáticas — Derivadas</div>
+                    <div class="task-meta">Alta prioridad · 90 min</div>
+                  </div>
+                  <div class="task-time">Hoy</div>
+                </div>
+                <div class="task-item">
+                  <div class="task-dot"></div>
+                  <div class="task-info">
+                    <div class="task-name">Historia — Restauración borbónica</div>
+                    <div class="task-meta">Alta prioridad · 75 min</div>
+                  </div>
+                  <div class="task-time">Martes</div>
+                </div>
+                <div class="task-item">
+                  <div class="task-dot"></div>
+                  <div class="task-info">
+                    <div class="task-name">Biología — Leyes de Mendel</div>
+                    <div class="task-meta">Alta prioridad · 90 min</div>
+                  </div>
+                  <div class="task-time">Miércoles</div>
+                </div>
+                <div class="task-item" style="background:var(--red-soft);border-radius:var(--radius-sm);padding:8px 10px;border:none">
+                  <div class="task-dot" style="background:var(--red)"></div>
+                  <div class="task-info">
+                    <div class="task-name" style="color:var(--red)">Simulacro EBAU completo</div>
+                    <div class="task-meta" style="color:var(--red);opacity:.8">180 minutos · Examen completo</div>
+                  </div>
+                  <div class="task-time" style="color:var(--red)">Viernes</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- ─── SECCIÓN: PLAN DE ESTUDIO ─────────────────────── -->
+      <div id="section-plan" class="app-section">
+        <div class="app-topbar">
+          <div>
+            <div class="app-topbar-title">Plan de estudio</div>
+            <div class="app-topbar-sub">Semana del 26 al 30 de mayo · Generado por IA según tu diagnóstico</div>
+          </div>
+          <div class="flex gap-8">
+            <button class="btn btn-outline btn-sm">Ajustar plan</button>
+            <button class="btn btn-primary btn-sm" onclick="showAppSection('ejercicios')">Empezar tarea →</button>
+          </div>
+        </div>
+
+        <!-- Aviso IA -->
+        <div style="background:var(--blue-xsoft);border:1px solid var(--blue-soft);border-radius:var(--radius-lg);padding:16px 20px;margin-bottom:24px;display:flex;gap:12px;align-items:flex-start">
+          <span style="font-size:20px">🤖</span>
+          <div>
+            <strong style="font-size:14px;color:var(--navy)">Tu plan se adapta según tus resultados.</strong>
+            <p style="font-size:13px;color:var(--text-mid);margin-top:4px;line-height:1.5">
+              Hoy deberías priorizar <strong>Historia: Restauración borbónica</strong>, porque aparece
+              frecuentemente en exámenes anteriores de Madrid y tu diagnóstico muestra baja precisión en este tema.
+              Después, continúa con las integrales de Matemáticas para cerrar el bloque de cálculo.
+            </p>
+          </div>
+        </div>
+
+        <div class="plan-week" id="plan-week-container">
+          <!-- Generado por JS -->
+        </div>
+      </div>
+
+
+      <!-- ─── SECCIÓN: EJERCICIOS ───────────────────────────── -->
+      <div id="section-ejercicios" class="app-section">
+        <div class="app-topbar">
+          <div>
+            <div class="app-topbar-title">Ejercicios por tema</div>
+            <div class="app-topbar-sub">Práctica guiada con corrección automática y feedback inmediato</div>
+          </div>
+        </div>
+
+        <div class="ej-header">
+          <select class="form-select" style="max-width:200px">
+            <option selected>Matemáticas</option>
+            <option>Historia de España</option>
+            <option>Lengua Castellana</option>
+            <option>Inglés</option>
+            <option>Biología</option>
+          </select>
+          <select class="form-select" style="max-width:240px">
+            <option selected>Integrales indefinidas</option>
+            <option>Derivadas</option>
+            <option>Probabilidad</option>
+            <option>Matrices</option>
+          </select>
+          <span class="badge badge-red">Alta dificultad</span>
+          <span class="badge badge-blue">Recomendado por IA</span>
+        </div>
+
+        <div class="card ej-card">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px">
+            <div>
+              <span style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:var(--blue-mid)">Matemáticas · Integrales indefinidas</span>
+              <div style="font-size:12px;color:var(--text-muted);margin-top:2px">Ejercicio 1 de 8 · Examen tipo EBAU Madrid 2023</div>
+            </div>
+            <span class="badge badge-orange">Alta dificultad</span>
+          </div>
+
+          <div class="ej-enunciado">
+            Calcula la integral indefinida de f(x) = 4x³
+          </div>
+
+          <div class="ej-options" id="ej-options">
+            <div class="ej-option" onclick="selectEjOption(this, 0)">
+              <div class="opt-letter">A</div>
+              <span>x⁴ + C</span>
+            </div>
+            <div class="ej-option" onclick="selectEjOption(this, 1)">
+              <div class="opt-letter">B</div>
+              <span>4x⁴ + C</span>
+            </div>
+            <div class="ej-option" onclick="selectEjOption(this, 2)">
+              <div class="opt-letter">C</div>
+              <span>x⁴/4 + C</span>
+            </div>
+            <div class="ej-option" onclick="selectEjOption(this, 3)">
+              <div class="opt-letter">D</div>
+              <span>12x² + C</span>
+            </div>
+          </div>
+
+          <div class="ej-feedback" id="ej-feedback"></div>
+
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:20px;flex-wrap:wrap;gap:10px">
+            <button class="btn btn-primary" id="ej-check-btn" onclick="checkEjercicio()" disabled>
+              Comprobar respuesta
+            </button>
+            <button class="btn btn-ghost btn-sm" id="ej-ia-btn" onclick="showAppSection('explicacion')" style="display:none">
+              🤖 Ver explicación completa con IA →
+            </button>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- ─── SECCIÓN: EXPLICACIÓN IA ──────────────────────── -->
+      <div id="section-explicacion" class="app-section">
+        <div class="app-topbar">
+          <div>
+            <div class="app-topbar-title">Explicación con IA</div>
+            <div class="app-topbar-sub">Matemáticas · Integrales indefinidas</div>
+          </div>
+          <button class="btn btn-outline btn-sm" onclick="showAppSection('ejercicios')">← Volver a ejercicios</button>
+        </div>
+
+        <div style="max-width:700px">
+          <div class="ia-header">
+            <span style="font-size:24px">🤖</span>
+            <div>
+              <div style="font-weight:700;font-size:16px">Análisis de tu respuesta</div>
+              <div style="font-size:13px;opacity:.75;margin-top:2px">BoostPath IA · Matemáticas: Integrales</div>
+            </div>
+            <div style="margin-left:auto"><span class="ia-chip">IA</span></div>
+          </div>
+
+          <!-- Comparativa de respuestas -->
+          <div class="ia-answer-comparison" style="margin-bottom:20px">
+            <div class="ia-answer-box wrong">
+              <div class="ia-answer-label">Tu respuesta</div>
+              <div class="ia-answer-val">4x⁴ + C</div>
+              <div style="font-size:12px;color:var(--red);margin-top:6px">✗ Incorrecta</div>
+            </div>
+            <div class="ia-answer-box right">
+              <div class="ia-answer-label">Respuesta correcta</div>
+              <div class="ia-answer-val">x⁴ + C</div>
+              <div style="font-size:12px;color:var(--green);margin-top:6px">✓ Correcta</div>
+            </div>
+          </div>
+
+          <!-- Explicación paso a paso -->
+          <div class="ia-explanation">
+            <div class="ia-step">
+              <div class="ia-step-num">1</div>
+              <div class="ia-step-content">
+                <div class="ia-step-title">La regla de integración de potencias</div>
+                <div class="ia-step-text">
+                  Para integrar cualquier potencia de x, la regla es:
+                  <strong>∫xⁿ dx = xⁿ⁺¹ / (n+1) + C</strong>.
+                  Aumentas el exponente en 1 y luego divides por ese nuevo exponente.
+                </div>
+              </div>
+            </div>
+            <div class="ia-step">
+              <div class="ia-step-num">2</div>
+              <div class="ia-step-content">
+                <div class="ia-step-title">Aplicamos la regla a nuestro ejercicio</div>
+                <div class="ia-step-text">
+                  Tenemos f(x) = 4x³. El coeficiente 4 no cambia durante la integración.<br>
+                  Aplicamos la regla a x³: el exponente pasa de 3 a 4, y dividimos por 4.<br>
+                  Resultado parcial: 4 · (x⁴/4) + C
+                </div>
+              </div>
+            </div>
+            <div class="ia-step">
+              <div class="ia-step-num">3</div>
+              <div class="ia-step-content">
+                <div class="ia-step-title">Simplificamos</div>
+                <div class="ia-step-text">
+                  4 · (x⁴/4) = x⁴. Por tanto, la integral es <strong>x⁴ + C</strong>.
+                  Los 4 del coeficiente y del denominador se cancelan.
+                </div>
+              </div>
+            </div>
+            <div class="ia-step">
+              <div class="ia-step-num">4</div>
+              <div class="ia-step-content">
+                <div class="ia-step-title">¿Por qué tu respuesta no era correcta?</div>
+                <div class="ia-step-text">
+                  Elegiste 4x⁴ + C, que sería el resultado de multiplicar sin dividir por el nuevo exponente.
+                  El error más frecuente es olvidar el paso de dividir. Recuerda siempre comprobar
+                  derivando el resultado: la derivada de x⁴ es 4x³ ✓.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Consejo -->
+          <div style="background:var(--orange-soft,#FEF3C7);border:1px solid #FDE68A;border-radius:var(--radius);padding:16px;margin-top:16px;display:flex;gap:12px">
+            <span style="font-size:20px">💡</span>
+            <div>
+              <strong style="font-size:14px;color:var(--orange)">Consejo para el examen</strong>
+              <p style="font-size:13px;color:var(--text-mid);margin-top:4px;line-height:1.5">
+                Siempre que integres una potencia, verifica tu resultado derivándolo.
+                Si obtienes la función original, la integral es correcta. Este truco
+                evita errores en los exámenes y no cuesta nada de tiempo.
+              </p>
+            </div>
+          </div>
+
+          <div style="display:flex;gap:10px;margin-top:20px;flex-wrap:wrap">
+            <button class="btn btn-primary" onclick="showAppSection('ejercicios')">Practicar ejercicios similares →</button>
+            <button class="btn btn-outline" onclick="showAppSection('plan')">Volver al plan de estudio</button>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- ─── SECCIÓN: BIBLIOTECA ──────────────────────────── -->
+      <div id="section-biblioteca" class="app-section">
+        <div class="app-topbar">
+          <div>
+            <div class="app-topbar-title">Exámenes anteriores</div>
+            <div class="app-topbar-sub">Exámenes oficiales organizados por asignatura, comunidad y año</div>
+          </div>
+        </div>
+
+        <div style="background:var(--green-xsoft);border:1px solid var(--green-soft);border-radius:var(--radius);padding:12px 18px;margin-bottom:20px;display:flex;align-items:center;gap:12px">
+          <span style="font-size:18px">✓</span>
+          <span style="font-size:14px;font-weight:600;color:var(--green)">Contenido basado en exámenes oficiales de la EBAU/EVAU/PAU</span>
+        </div>
+
+        <div class="bib-filters">
+          <select class="form-select" style="max-width:180px">
+            <option selected>Todas las CCAA</option>
+            <option>Madrid</option>
+            <option>Cataluña</option>
+            <option>Andalucía</option>
+            <option>País Vasco</option>
+          </select>
+          <select class="form-select" style="max-width:140px">
+            <option selected>Todos los años</option>
+            <option>2024</option>
+            <option>2023</option>
+            <option>2022</option>
+          </select>
+          <select class="form-select" style="max-width:220px">
+            <option selected>Todas las asignaturas</option>
+            <option>Matemáticas</option>
+            <option>Historia de España</option>
+            <option>Lengua Castellana</option>
+            <option>Inglés</option>
+            <option>Biología</option>
+          </select>
+          <select class="form-select" style="max-width:180px">
+            <option selected>Todas las dificultades</option>
+            <option>Alta</option>
+            <option>Media</option>
+          </select>
+        </div>
+
+        <div class="bib-table" id="bib-table">
+          <!-- Generado por JS -->
+        </div>
+      </div>
+
+
+      <!-- ─── SECCIÓN: CALENDARIO ──────────────────────────── -->
+      <div id="section-calendario" class="app-section">
+        <div class="app-topbar">
+          <div>
+            <div class="app-topbar-title">Calendario de estudio</div>
+            <div class="app-topbar-sub">Mayo 2026 · 21 días hasta la EBAU</div>
+          </div>
+          <div class="flex gap-8">
+            <button class="btn btn-outline btn-sm">← Abril</button>
+            <button class="btn btn-outline btn-sm">Junio →</button>
+          </div>
+        </div>
+
+        <div class="card" style="margin-bottom:20px">
+          <div class="cal-grid">
+            <div class="cal-header-day">Lun</div>
+            <div class="cal-header-day">Mar</div>
+            <div class="cal-header-day">Mié</div>
+            <div class="cal-header-day">Jue</div>
+            <div class="cal-header-day">Vie</div>
+            <div class="cal-header-day">Sáb</div>
+            <div class="cal-header-day">Dom</div>
+          </div>
+          <div class="cal-grid" id="calendar-grid">
+            <!-- Generado por JS -->
+          </div>
+          <div class="cal-legend">
+            <div class="cal-legend-item"><div class="cal-legend-dot" style="background:var(--green-soft);border:1px solid var(--green-mid)"></div> Completado</div>
+            <div class="cal-legend-item"><div class="cal-legend-dot" style="background:var(--blue-soft);border:1px solid var(--blue-mid)"></div> Hoy</div>
+            <div class="cal-legend-item"><div class="cal-legend-dot" style="background:var(--bg);border:1px solid var(--border)"></div> Pendiente</div>
+            <div class="cal-legend-item"><div class="cal-legend-dot" style="background:var(--red-soft);border:1px solid var(--red)"></div> Simulacro</div>
+          </div>
+        </div>
+
+        <!-- Alertas -->
+        <div class="card">
+          <div class="card-header"><div class="card-title">Recordatorios y alertas</div></div>
+          <div style="display:flex;flex-direction:column;gap:10px">
+            <div style="display:flex;align-items:center;gap:12px;padding:12px;background:var(--red-soft);border-radius:var(--radius);border:1px solid #FECACA">
+              <span style="font-size:18px">⚠</span>
+              <div>
+                <div style="font-size:13px;font-weight:700;color:var(--red)">Atención: llevas 3 días sin practicar Biología</div>
+                <div style="font-size:12px;color:var(--text-muted);margin-top:2px">Este tema necesita refuerzo antes del próximo simulacro del viernes 30.</div>
+              </div>
+            </div>
+            <div style="display:flex;align-items:center;gap:12px;padding:12px;background:var(--orange-soft,#FEF3C7);border-radius:var(--radius);border:1px solid #FDE68A">
+              <span style="font-size:18px">📅</span>
+              <div>
+                <div style="font-size:13px;font-weight:700;color:var(--orange)">Simulacro completo el viernes 30 de mayo</div>
+                <div style="font-size:12px;color:var(--text-muted);margin-top:2px">Reserva 3 horas. Simula las condiciones reales del examen.</div>
+              </div>
+            </div>
+            <div style="display:flex;align-items:center;gap:12px;padding:12px;background:var(--green-xsoft);border-radius:var(--radius);border:1px solid var(--green-soft)">
+              <span style="font-size:18px">🎯</span>
+              <div>
+                <div style="font-size:13px;font-weight:700;color:var(--green)">¡EBAU Madrid el 10 de junio!</div>
+                <div style="font-size:12px;color:var(--text-muted);margin-top:2px">Quedan 16 días. Tu plan está optimizado para llegar en el mejor estado.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- ─── SECCIÓN: PERFIL ──────────────────────────────── -->
+      <div id="section-perfil" class="app-section">
+        <div class="app-topbar">
+          <div class="app-topbar-title">Mi perfil</div>
+        </div>
+
+        <div class="perfil-hero">
+          <div class="perfil-avatar">A</div>
+          <div>
+            <div class="perfil-name">Ana García</div>
+            <div class="perfil-goal">Medicina — Universidad Autónoma de Madrid · EBAU Madrid 2026</div>
+            <div class="perfil-badge" style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap">
+              <span class="badge" style="background:rgba(255,255,255,.15);color:white">Plan Premium</span>
+              <span class="badge" style="background:rgba(255,255,255,.15);color:white">7 días de racha</span>
+              <span class="badge" style="background:rgba(255,255,255,.15);color:white">14 temas completados</span>
+            </div>
+          </div>
+          <div style="margin-left:auto">
+            <button class="btn btn-outline btn-sm" style="color:white;border-color:rgba(255,255,255,.3)">Editar perfil</button>
+          </div>
+        </div>
+
+        <div class="perfil-grid" style="margin-bottom:16px">
+          <div class="card">
+            <div class="card-title" style="margin-bottom:12px">Información académica</div>
+            <div style="display:flex;flex-direction:column;gap:10px">
+              <div class="flex justify-between" style="font-size:14px"><span style="color:var(--text-muted)">Nota objetivo</span><strong>12,8</strong></div>
+              <div class="flex justify-between" style="font-size:14px"><span style="color:var(--text-muted)">Nota estimada</span><strong style="color:var(--orange)">10,4</strong></div>
+              <div class="flex justify-between" style="font-size:14px"><span style="color:var(--text-muted)">Probabilidad de éxito</span><strong>62%</strong></div>
+              <div class="flex justify-between" style="font-size:14px"><span style="color:var(--text-muted)">Comunidad</span><strong>Madrid</strong></div>
+              <div class="flex justify-between" style="font-size:14px"><span style="color:var(--text-muted)">Días para la EBAU</span><strong style="color:var(--red)">21</strong></div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-title" style="margin-bottom:12px">Mis asignaturas</div>
+            <div style="display:flex;flex-wrap:wrap;gap:8px">
+              <span class="badge badge-blue">Lengua Castellana</span>
+              <span class="badge badge-blue">Historia de España</span>
+              <span class="badge badge-blue">Inglés</span>
+              <span class="badge badge-orange">Matemáticas ⚠</span>
+              <span class="badge badge-red">Biología ⚠</span>
+            </div>
+            <div class="divider"></div>
+            <div class="card-title" style="margin-bottom:12px">Estadísticas generales</div>
+            <div style="display:flex;flex-direction:column;gap:8px">
+              <div class="flex justify-between" style="font-size:14px"><span style="color:var(--text-muted)">Horas estudiadas</span><strong>87h</strong></div>
+              <div class="flex justify-between" style="font-size:14px"><span style="color:var(--text-muted)">Ejercicios resueltos</span><strong>412</strong></div>
+              <div class="flex justify-between" style="font-size:14px"><span style="color:var(--text-muted)">Tasa de aciertos</span><strong style="color:var(--green)">71%</strong></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title" style="margin-bottom:14px">Configuración de recordatorios</div>
+          <div style="display:flex;flex-direction:column;gap:12px">
+            <div class="flex justify-between items-center">
+              <div>
+                <div style="font-size:14px;font-weight:600">Recordatorio diario de estudio</div>
+                <div style="font-size:12px;color:var(--text-muted)">Te avisa cada día a las 9:00 para estudiar</div>
+              </div>
+              <div style="background:var(--green-mid);width:44px;height:24px;border-radius:99px;cursor:pointer;position:relative">
+                <div style="width:18px;height:18px;background:white;border-radius:50%;position:absolute;right:3px;top:3px"></div>
+              </div>
+            </div>
+            <div class="flex justify-between items-center">
+              <div>
+                <div style="font-size:14px;font-weight:600">Alertas de retraso en el plan</div>
+                <div style="font-size:12px;color:var(--text-muted)">Te avisa si llevas 2+ días sin estudiar un tema clave</div>
+              </div>
+              <div style="background:var(--green-mid);width:44px;height:24px;border-radius:99px;cursor:pointer;position:relative">
+                <div style="width:18px;height:18px;background:white;border-radius:50%;position:absolute;right:3px;top:3px"></div>
+              </div>
+            </div>
+            <div class="flex justify-between items-center">
+              <div>
+                <div style="font-size:14px;font-weight:600">Resumen semanal para familia</div>
+                <div style="font-size:12px;color:var(--text-muted)">Envía un informe de progreso cada domingo</div>
+              </div>
+              <div style="background:var(--border);width:44px;height:24px;border-radius:99px;cursor:pointer;position:relative">
+                <div style="width:18px;height:18px;background:white;border-radius:50%;position:absolute;left:3px;top:3px"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- ─── SECCIÓN: PANEL PADRES ────────────────────────── -->
+      <div id="section-padres" class="app-section">
+        <div class="app-topbar">
+          <div>
+            <div class="app-topbar-title">Panel de familia</div>
+            <div class="app-topbar-sub">Seguimiento del progreso de Ana · Actualizado hoy</div>
+          </div>
+        </div>
+
+        <div class="padres-hero">
+          <div class="padres-hero-text">
+            <div class="padres-title">Ana está en el buen camino</div>
+            <p class="padres-sub">
+              Lleva 7 días consecutivos estudiando y ha completado 14 temas.
+              Su nota estimada ha subido de 9,1 a 10,4 en las últimas dos semanas.
+            </p>
+            <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap">
+              <span class="badge" style="background:rgba(255,255,255,.15);color:white;font-size:13px;padding:6px 14px">7 días de racha</span>
+              <span class="badge" style="background:rgba(255,255,255,.15);color:white;font-size:13px;padding:6px 14px">87h estudiadas en total</span>
+            </div>
+          </div>
+          <div class="padres-stats-hero">
+            <div class="padres-stat">
+              <span class="padres-stat-val">10,4</span>
+              <span class="padres-stat-label">Nota estimada actual</span>
+            </div>
+            <div style="height:1px;background:rgba(255,255,255,.1)"></div>
+            <div class="padres-stat">
+              <span class="padres-stat-val">62%</span>
+              <span class="padres-stat-label">Probabilidad de alcanzar 12,8</span>
+            </div>
+            <div style="height:1px;background:rgba(255,255,255,.1)"></div>
+            <div class="padres-stat">
+              <span class="padres-stat-val">21</span>
+              <span class="padres-stat-label">Días restantes para la EBAU</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="padres-grid">
+          <div class="card">
+            <div class="card-title" style="margin-bottom:12px">Actividad reciente</div>
+            <div style="display:flex;flex-direction:column;gap:10px">
+              <div class="flex justify-between" style="font-size:14px;padding:8px 0;border-bottom:1px solid var(--border)">
+                <span style="color:var(--text-mid)">Horas esta semana</span>
+                <strong>11 de 18h objetivo</strong>
+              </div>
+              <div class="flex justify-between" style="font-size:14px;padding:8px 0;border-bottom:1px solid var(--border)">
+                <span style="color:var(--text-mid)">Días activos este mes</span>
+                <strong style="color:var(--green)">19 de 25 días</strong>
+              </div>
+              <div class="flex justify-between" style="font-size:14px;padding:8px 0;border-bottom:1px solid var(--border)">
+                <span style="color:var(--text-mid)">Ejercicios resueltos</span>
+                <strong>412 ejercicios</strong>
+              </div>
+              <div class="flex justify-between" style="font-size:14px;padding:8px 0">
+                <span style="color:var(--text-mid)">Tasa de aciertos</span>
+                <strong style="color:var(--green)">71%</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-title" style="margin-bottom:12px">Evolución de la nota estimada</div>
+            <div style="display:flex;align-items:flex-end;gap:6px;height:80px;margin-bottom:8px">
+              <div style="flex:1;background:var(--bg-alt);border-radius:4px 4px 0 0;height:65%"></div>
+              <div style="flex:1;background:var(--bg-alt);border-radius:4px 4px 0 0;height:70%"></div>
+              <div style="flex:1;background:var(--bg-alt);border-radius:4px 4px 0 0;height:72%"></div>
+              <div style="flex:1;background:var(--blue-soft);border-radius:4px 4px 0 0;height:75%"></div>
+              <div style="flex:1;background:var(--blue-mid);border-radius:4px 4px 0 0;height:80%"></div>
+            </div>
+            <div style="display:flex;justify-content:space-between;font-size:11px;color:var(--text-muted)">
+              <span>Ene</span><span>Feb</span><span>Mar</span><span>Abr</span><span>May</span>
+            </div>
+            <div style="margin-top:10px;font-size:13px;color:var(--text-muted)">
+              De <strong>9,1</strong> en enero a <strong style="color:var(--blue-mid)">10,4</strong> en mayo.
+              Evolución positiva y constante.
+            </div>
+          </div>
+        </div>
+
+        <div class="vs-card" style="margin-bottom:16px">
+          <div class="vs-card-title">BoostPath vs. Academia tradicional</div>
+          <div class="vs-row">
+            <span class="vs-item">Coste mensual</span>
+            <span class="vs-val-bad">200–400 €/mes (academia)</span>
+            <span class="vs-val-good">19,99 €/mes</span>
+          </div>
+          <div class="vs-row">
+            <span class="vs-item">Personalización</span>
+            <span style="color:var(--text-muted)">Genérica por grupo</span>
+            <span class="vs-val-good">100% personalizada con IA</span>
+          </div>
+          <div class="vs-row">
+            <span class="vs-item">Seguimiento de progreso</span>
+            <span style="color:var(--text-muted)">Limitado o inexistente</span>
+            <span class="vs-val-good">Tiempo real con datos</span>
+          </div>
+          <div class="vs-row">
+            <span class="vs-item">Disponibilidad</span>
+            <span style="color:var(--text-muted)">Días y horas fijos</span>
+            <span class="vs-val-good">24/7 desde cualquier dispositivo</span>
+          </div>
+        </div>
+
+        <div style="background:var(--blue-xsoft);border:1px solid var(--blue-soft);border-radius:var(--radius-lg);padding:20px 24px">
+          <p style="font-size:14px;color:var(--text-mid);line-height:1.6">
+            <strong style="color:var(--navy)">Nota para padres:</strong>
+            BoostPath no monitoriza ni controla al estudiante. Este panel muestra únicamente
+            el progreso académico para que puedas apoyar a Ana con información real.
+            La motivación y el esfuerzo siguen siendo suyos.
+          </p>
+        </div>
+      </div>
+
+    </main>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════
+     SCRIPTS
+══════════════════════════════════════════════════════════════ -->
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
